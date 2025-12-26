@@ -8,7 +8,7 @@ const client = new Client({
     ]
 });
 
-const TOKEN = "process.env.TOKEN";
+const TOKEN = process.env.TOKEN;
 
 client.on("ready", () => {
     console.log(`Bot đã online: ${client.user.tag}`);
@@ -27,3 +27,4 @@ client.on("messageCreate", (message) => {
 });
 
 client.login(TOKEN);
+
